@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Impressum – Packman GmbH</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#ffffff;
+      --accent:#535da1;
+      --muted:#6b6f82;
+      --text:#111827;
+      --radius:12px;
+      font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:linear-gradient(180deg,#eef1ff 0%,var(--bg) 100%);
+      color:var(--text);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.6;
+      padding:32px;
+    }
+
+    .container{
+      max-width:1000px;
+      margin:0 auto;
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 8px 30px rgba(16,24,40,0.08);
+      overflow:hidden;
+    }
+
+    header{
+      display:flex;
+      gap:20px;
+      align-items:center;
+      padding:28px 32px;
+      background:linear-gradient(90deg,var(--accent),#6a6fc7);
+      color:#fff;
+    }
+    .brand{
+      display:flex;
+      gap:16px;
+      align-items:center;
+    }
+    .logo{
+      width:68px;
+      height:68px;
+      border-radius:10px;
+      background:rgba(255,255,255,0.12);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-weight:700;
+      font-size:22px;
+    }
+    h1{margin:0;font-size:20px}
+    .lead{opacity:0.95;margin-top:4px;font-size:13px;color:rgba(255,255,255,0.9)}
+
+    .content{
+      display:grid;
+      grid-template-columns:1fr 360px;
+      gap:28px;
+      padding:28px 32px;
+    }
+
+    .impressum-card{
+      background:linear-gradient(180deg,#fff,#fbfbff);
+      border-radius:10px;
+      padding:22px;
+      box-shadow:0 6px 20px rgba(16,24,40,0.04);
+    }
+
+    h2{margin-top:0;color:var(--accent)}
+    table{width:100%;border-collapse:collapse;font-size:15px}
+    td{padding:10px 8px;border-bottom:1px solid #f0f2ff;vertical-align:top}
+    td.label{width:40%;font-weight:600;color:var(--muted)}
+    td.value{color:#0f1724}
+
+    .note{
+      font-size:13px;color:var(--muted);margin-top:12px;background:#fbfbff;padding:14px;border-radius:8px;border:1px solid #f0f2ff;
+    }
+
+    .side{
+      padding:0 8px;
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+    }
+
+    .contact-box{
+      background:linear-gradient(180deg,#fff,#fbfbff);
+      border-radius:10px;padding:18px;
+      box-shadow:0 6px 20px rgba(16,24,40,0.04);
+    }
+    .contact-item{display:flex;gap:12px;align-items:center;margin-bottom:8px}
+    .small{font-size:13px;color:var(--muted)}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+
+    footer{
+      padding:18px 32px;
+      background:#fbfbff;
+      font-size:13px;color:var(--muted);
+      border-top:1px solid #f0f2ff;
+      display:flex;justify-content:space-between;align-items:center;
+    }
+
+    @media (max-width:900px){
+      .content{grid-template-columns:1fr; padding:20px}
+      .side{order:2}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">PM</div>
+        <div>
+          <h1>Impressum</h1>
+          <div class="lead">Packman GmbH — rechtliche Informationen</div>
+        </div>
+      </div>
+      <div style="margin-left:auto;text-align:right">
+        <div style="font-weight:600">Kontakt</div>
+        <div style="font-size:13px;color:rgba(255,255,255,0.9)">packman1675@uebungsfirmen.at • +43 02952/2223 – 41</div>
+      </div>
+    </header>
+
+    <div class="content">
+
+      <!-- Hauptbereich -->
+      <div>
+        <section class="impressum-card">
+          <h2>Firmendaten</h2>
+          <table>
+            <tr>
+              <td class="label">Vollständiger Firmenname</td>
+              <td class="value">Packman GmbH</td>
+            </tr>
+            <tr>
+              <td class="label">Unternehmenszweck</td>
+              <td class="value">Büroausstattung und Büroartikel</td>
+            </tr>
+            <tr>
+              <td class="label">Adresse</td>
+              <td class="value">Kirchenplatz 2, 2020 Hollabrunn, Österreich</td>
+            </tr>
+            <tr>
+              <td class="label">E-Mail</td>
+              <td class="value"><a href="mailto:packman1675@uebungsfirmen.at">packman1675@uebungsfirmen.at</a></td>
+            </tr>
+            <tr>
+              <td class="label">Telefon</td>
+              <td class="value"><a href="tel:+4302952222341">+43 02952/2223 – 41</a></td>
+            </tr>
+            <tr>
+              <td class="label">Rechtsform</td>
+              <td class="value">Gesellschaft mit beschränkter Haftung (GmbH)</td>
+            </tr>
+            <tr>
+              <td class="label">Geschäftsführung</td>
+              <td class="value">Mag. Susanne Wickenhauser</td>
+            </tr>
+            <tr>
+              <td class="label">UID-Nummer</td>
+              <td class="value">ATU3016756</td>
+            </tr>
+            <tr>
+              <td class="label">Firmenbuchnummer</td>
+              <td class="value">AT010001675</td>
+            </tr>
+            <tr>
+              <td class="label">Firmenbuchgericht</td>
+              <td class="value">Seilerstätte 5/8, A 1010 Wien</td>
+            </tr>
+            <tr>
+              <td class="label">Gewerbebehörde</td>
+              <td class="value">BH-Hollabrunn</td>
+            </tr>
+            <tr>
+              <td class="label">Berufsbezeichnung</td>
+              <td class="value">Einzelhandel/Großhandel</td>
+            </tr>
+            <tr>
+              <td class="label">Verleihungsstaat</td>
+              <td class="value">Österreich</td>
+            </tr>
+          </table>
+
+          <div class="note">
+            Dieses Impressum gilt für die Website sowie alle zugehörigen Dienste und Social-Media-Präsenzen der Packman GmbH.
+          </div>
+        </section>
+
+        <section class="impressum-card" style="margin-top:18px">
+          <h2>Haftung & Rechtliches</h2>
+
+          <p style="margin:0 0 10px 0;color:var(--muted)">Haftung für Inhalte</p>
+          <p style="margin:0 0 12px 0">Als Diensteanbieter sind wir gemäß § 7 Abs.1 ECG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Haftungsansprüche gegen die Packman GmbH, welche sich auf Schäden materieller oder ideeller Art beziehen, die durch die Nutzung oder Nichtnutzung der dargebotenen Informationen verursacht wurden, sind ausgeschlossen, sofern unsererseits kein nachweislich vorsätzliches oder grob fahrlässiges Verschulden vorliegt.</p>
+
+          <p style="margin:0 0 10px 0;color:var(--muted)">Haftung für Links</p>
+          <p style="margin:0 0 12px 0">Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen.</p>
+
+          <p style="margin:0 0 10px 0;color:var(--muted)">Urheberrecht</p>
+          <p style="margin:0 0 6px 0">Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem österreichischen Urheberrecht. Beiträge Dritter sind als solche gekennzeichnet.</p>
+
+        </section>
+
+        <section class="impressum-card" style="margin-top:18px">
+          <h2>Datenschutzhinweis</h2>
+          <p style="margin:0 0 10px 0;color:var(--muted)">Kurzinformation zur Datenverarbeitung</p>
+          <p style="margin:0 0 12px 0">Personenbezogene Daten, die Sie uns über Formulare oder Kontaktaufnahme übermitteln, werden gemäß den geltenden Datenschutzbestimmungen verarbeitet und nur zum Zweck der Bearbeitung Ihrer Anfrage verwendet. Weitere Informationen entnehmen Sie bitte unserer ausführlichen Datenschutzerklärung (auf Anfrage).</p>
+
+          <p style="margin:0;color:var(--muted)"><strong>Verantwortlich für den Datenschutz:</strong> Packman GmbH — packman1675@uebungsfirmen.at</p>
+        </section>
+      </div>
+
+      <!-- Seitenleiste -->
+      <aside class="side">
+        <div class="contact-box">
+          <h3 style="margin:0 0 10px 0;color:var(--accent)">Schnelle Kontaktangaben</h3>
+          <div class="contact-item">
+            <div style="font-weight:600;width:110px">Adresse</div>
+            <div class="small">Kirchenplatz 2<br>2020 Hollabrunn</div>
+          </div>
+          <div class="contact-item">
+            <div style="font-weight:600;width:110px">Telefon</div>
+            <div class="small"><a href="tel:+4302952222341">+43 02952/2223 – 41</a></div>
+          </div>
+          <div class="contact-item">
+            <div style="font-weight:600;width:110px">E-Mail</div>
+            <div class="small"><a href="mailto:packman1675@uebungsfirmen.at">packman1675@uebungsfirmen.at</a></div>
+          </div>
+          <div class="contact-item">
+            <div style="font-weight:600;width:110px">Firmenbuch</div>
+            <div class="small">AT010001675<br>Seilerstätte 5/8, 1010 Wien</div>
+          </div>
+        </div>
+
+        <div class="contact-box">
+          <h3 style="margin:0 0 10px 0;color:var(--accent)">Geschäftsführung</h3>
+          <p style="margin:0 0 8px 0"><strong>Mag. Susanne Wickenhauser</strong></p>
+          <p class="small" style="margin:0">Bei rechtlichen oder geschäftlichen Fragen wenden Sie sich bitte per E-Mail an <a href="mailto:packman1675@uebungsfirmen.at">packman1675@uebungsfirmen.at</a>.</p>
+        </div>
+
+        <div class="contact-box">
+          <h3 style="margin:0 0 10px 0;color:var(--accent)">Aufsichtsbehörde</h3>
+          <p class="small" style="margin:0">BH-Hollabrunn (Gewerbebehörde)</p>
+        </div>
+
+        <div class="contact-box">
+          <h3 style="margin:0 0 10px 0;color:var(--accent)">Berufsrecht</h3>
+          <p class="small" style="margin:0">
+            <a href="https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=10007517" target="_blank">
+              Rechtsinformationssystem Österreich
+            </a>
+          </p>
+        </div>
+      </aside>
+
+    </div>
+
+    <footer>
+      <div>© <span id="year"></span> Packman GmbH – Übungsfirma der BHAK-Hollabrunn</div>
+      <div><a href="impressum.html">Impressum</a> • <a href="datenschutz.html">Datenschutzerklärung</a></div>
+    </footer>
+  </div>
+
+  <script>
+    // aktuelles Jahr setzen
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
